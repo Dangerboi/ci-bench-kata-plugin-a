@@ -1,0 +1,19 @@
+[
+{"name": "compat-minimum-1of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "1/6"}},
+{"name": "compat-minimum-2of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "2/6"}},
+{"name": "compat-minimum-3of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "3/6"}},
+{"name": "compat-minimum-4of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "4/6"}},
+{"name": "compat-minimum-5of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "5/6"}},
+{"name": "compat-minimum-6of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "6/6"}},
+{"name": "compat-0.27.0-1of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "1/6"}},
+{"name": "compat-0.27.0-2of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "2/6"}},
+{"name": "compat-0.27.0-3of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "3/6"}},
+{"name": "compat-0.27.0-4of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "4/6"}},
+{"name": "compat-0.27.0-5of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "5/6"}},
+{"name": "compat-0.27.0-6of6", "argv": ["bun", "run", "test"], "env": {"KATA_TEST_SHARD": "6/6"}},
+{"name": "static", "argv": ["sh", "-c", "bun run check:plugins && bun run typecheck && bun run measure:wording --check && bun run check:rules && bun run check:docs && bun run check:changelog"]},
+{"name": "claude-2.1.334", "argv": ["sh", "-c", "bun run validate:claude && bun run test:claude"]},
+{"name": "claude-2.1.337", "argv": ["sh", "-c", "bun run validate:claude && bun run test:claude"]},
+{"name": "hermes", "argv": ["bun", "run", "smoke:hermes"]},
+{"name": "omp-attention", "argv": ["bun", "run", "smoke:omp-attention"]}
+]
