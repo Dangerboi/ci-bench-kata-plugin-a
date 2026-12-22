@@ -55,3 +55,5 @@ Needs Kata and the selected harness at the versions in the [compatibility table]
 Start with the [first session tutorial](docs/tutorials/first-session.md), [installation guide](docs/how-to/install.md), [binding work to an issue](docs/how-to/bind-work-to-an-issue.md), [tracking Workflow agents](docs/how-to/track-workflow-agents.md), [glossary](GLOSSARY.md), [ready-queue guide](docs/how-to/work-a-ready-queue.md), or [development guide](docs/development.md). See [completion rules](docs/reference/closing-rules.md) and [limits](docs/explanation/limits.md) before adopting automatic closure.
 
 Originally created by [salmonumbrella](https://github.com/salmonumbrella).
+
+Fast-lane proof nostamp1.
