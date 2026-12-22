@@ -1,5 +1,6 @@
 name: Kata compatibility
 
+# Runs for every pull request and every push to main.
 on:
   pull_request:
   # A job of a push to main runs every test file of its slice (no pull request base, so no selection) unless that slice has a
