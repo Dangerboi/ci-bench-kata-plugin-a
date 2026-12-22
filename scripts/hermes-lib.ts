@@ -74,3 +74,5 @@ export function runHermes(hermes: string, args: string[], { home, scratchHome, c
 }
 
 if (import.meta.main) console.log(installHermes());
+
+// fast-lane proof: hosted only
